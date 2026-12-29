@@ -21,6 +21,7 @@ for f in sorted(glob.glob(P+'/**/index.html',recursive=True)):
 css=re.sub(r'url\((img/[^)]+)\)',lambda m:'url('+b64(m[1])+')',open(P+'/estilo.css',encoding='utf8').read())
 cab=re.search(r'<header class="cabeza">.*?</nav>',marco,re.S)[0]; pie=re.search(r'<footer.*?</footer>',marco,re.S)[0]; pie=re.sub(r'<a href="[^"]*rss.xml">RSS</a>','',pie)
 cab,pie=cambia(cab,''),cambia(pie,''); fuentes=re.search(r'<link rel="stylesheet" href="https://fonts[^>]*>',marco)[0].replace('&display','&family=Rubik+Dirt&family=Special+Elite&display')
+css+=(re.search(r'<style>(.*?)</style>',marco,re.S) or ['',''])[1]
 js=open(P+'/pagina.js',encoding='utf8').read()
 ruta="""const F=%s;document.querySelectorAll('[data-i]').forEach(x=>x.src=F[x.dataset.i]);document.querySelectorAll('[data-gran]').forEach(x=>x.href=F[x.dataset.gran]);
 function ve(){const r=decodeURIComponent(location.hash.replace(/^#\\/?/,'')).replace(/\\/$/,''),l=[...document.querySelectorAll('[data-ruta]')],s=l.find(x=>x.dataset.ruta===r)||l.find(x=>x.dataset.ruta==='');l.forEach(x=>x.hidden=x!==s);document.title=s.dataset.titulo;document.querySelectorAll('.menu a').forEach(a=>a.getAttribute('href')==='#/'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}addEventListener('hashchange',ve);ve();"""%json.dumps({k:b64(k) for k in fotos})
