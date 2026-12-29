@@ -1,0 +1,13 @@
+{
+ "estado": "publicada",
+ "titulo": "EJEMPLO: tocada de barrio",
+ "lugar": "Bar de ejemplo",
+ "ciudad": "Ciudad de México",
+ "fecha": "2027-01-30",
+ "hora": "21:00",
+ "precio": "Entrada libre",
+ "boletos": "",
+ "texto": "Este evento es de muestra. Bórralo u ocúltalo desde el panel cuando agregues el primero de verdad.",
+ "foto": "",
+ "ejemplo": true
+}

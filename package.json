@@ -1,0 +1,1 @@
+{"name":"la-rockola-en-el-tiempo","private":true,"type":"module","scripts":{"build":"node construir.mjs"}}

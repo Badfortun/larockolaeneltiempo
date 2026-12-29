@@ -1,0 +1,13 @@
+{
+ "estado": "publicada",
+ "titulo": "EJEMPLO: tu concierto aquí",
+ "lugar": "Foro de ejemplo",
+ "ciudad": "Ciudad de México",
+ "fecha": "2027-02-19",
+ "hora": "20:30",
+ "precio": "$650",
+ "boletos": "",
+ "texto": "Este evento es de muestra. Bórralo u ocúltalo desde el panel cuando agregues el primero de verdad.",
+ "foto": "",
+ "ejemplo": true
+}

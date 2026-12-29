@@ -1,0 +1,13 @@
+{
+ "nombre": "La Rockola en el Tiempo",
+ "lema": "Formemos una gran comunidad musical",
+ "descripcion": "Conciertos, festivales, efemérides y nuevos talentos contados desde la Ciudad de México.",
+ "url": "https://badfortun.github.io/larockolaeneltiempo",
+ "repo": "Badfortun/larockolaeneltiempo",
+ "enPruebas": true,
+ "redes": {
+  "Instagram": "https://www.instagram.com/larockolaeneltiempo/",
+  "YouTube": "https://www.youtube.com/@larockolaeneltiempo",
+  "Facebook": "https://www.facebook.com/larockolaeneltiempo/"
+ }
+}

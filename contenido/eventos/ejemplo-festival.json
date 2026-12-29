@@ -1,0 +1,13 @@
+{
+ "estado": "publicada",
+ "titulo": "EJEMPLO: tu festival aquí",
+ "lugar": "Recinto de ejemplo",
+ "ciudad": "Ciudad de México",
+ "fecha": "2027-03-13",
+ "hora": "14:00",
+ "precio": "Desde $900",
+ "boletos": "",
+ "texto": "Este evento es de muestra. Bórralo u ocúltalo desde el panel cuando agregues el primero de verdad.",
+ "foto": "",
+ "ejemplo": true
+}
