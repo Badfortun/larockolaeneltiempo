@@ -37,3 +37,6 @@ html{font-size:clamp(16px,10px + .42vw,22px)}main{max-width:56rem}
 @media(max-height:480px){.herramientas{position:static}#barra{min-height:48px;padding-block:4px}.pie{padding-block:5px}.conb{flex-direction:row}.conb .bandeja{flex:1;min-width:0}.pie.conb button.fuerte{width:auto}body:has(.conb){padding-bottom:110px}}
 .abre span{overflow-wrap:anywhere;max-height:100%;overflow:hidden}
 @media(max-width:360px){#barra{gap:8px;padding-inline:10px;font-size:1.15rem}#modo{padding:3px 6px}.hueco.solo .abre span{font-size:.9rem}}
+.casilla{display:flex;gap:10px;align-items:center;min-height:44px;margin:0}.casilla input{width:24px;height:24px;margin:0;flex:none}
+.marcov{height:68vh;overflow:hidden;background:#8a8272;margin:8px 0}.marcov iframe{max-width:none}#vivo{display:none}
+@media(min-width:1100px){body.conlado main{margin:0;width:56vw;max-width:none;padding-inline:24px}#vivo{display:flex;flex-direction:column;position:fixed;right:0;top:60px;bottom:0;width:44vw;padding:4px 14px 80px;background:#ded5bf;border-left:3px solid #1a1816;z-index:12}#vivo .marcov{flex:1;height:auto}body.conlado .pie #ver{display:none}}
