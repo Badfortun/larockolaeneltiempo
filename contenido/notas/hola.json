@@ -1,0 +1,27 @@
+{
+ "estado": "publicada",
+ "seccion": "conciertos",
+ "titulo": "Hola",
+ "resumen": "",
+ "bloques": [
+  {
+   "t": "galeria",
+   "fs": [
+    "fotos/2026-12-29-c7c9bc85.jpg",
+    "fotos/2026-12-29-99824a69.jpg",
+    "fotos/2026-12-29-4e55ed31.jpg"
+   ]
+  }
+ ],
+ "foto": "fotos/2026-12-29-c7c9bc85.jpg",
+ "autor": "La Rockola en el Tiempo",
+ "fecha": "2026-12-29T17:30",
+ "lugar": "",
+ "artista": "",
+ "estilo": {
+  "fondo": "#f1ebdc",
+  "acento": "#f7d100",
+  "letra": "cartel"
+ },
+ "video": ""
+}
